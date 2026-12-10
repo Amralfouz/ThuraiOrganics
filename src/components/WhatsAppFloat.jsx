@@ -9,7 +9,7 @@ export default function WhatsAppFloat() {
         </div>
       </div>
       <a
-        href="https://wa.me/94706099960"
+       href="https://wa.me/94770357857"
         target="_blank"
         rel="noopener noreferrer"
         className="bg-[#25D366] hover:bg-[#20b859] text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-110 flex items-center justify-center z-50 animate-pulse"
