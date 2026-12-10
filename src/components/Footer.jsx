@@ -71,7 +71,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center justify-center sm:justify-start gap-3 text-sm text-gray-500">
                 <FiPhone className="w-4 h-4 text-[#2E7D32] flex-shrink-0" />
-                <span>+94 70 609 0960</span>
+                <span>0770357857</span>
               </li>
               <li className="flex items-center justify-center sm:justify-start gap-3 text-sm text-gray-500">
                 <FiMail className="w-4 h-4 text-[#2E7D32] flex-shrink-0" />
