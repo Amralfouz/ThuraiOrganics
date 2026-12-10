@@ -16,7 +16,7 @@ export default function Contact() {
     <>
       <PageMeta
         title="Contact Us"
-        description="Contact Thurai Organics in Sammanthurai. Call 070 609 0960, email thuraiorganics@gmail.com or enquire on WhatsApp at 070 609 9960."
+        description="Contact Thurai Organics in Sammanthurai. Call 077 035 7857, email thuraiorganics@gmail.com or enquire on WhatsApp at 077 035 7857."
       />
       <PageIntro
         eyebrow="LET’S TALK"
